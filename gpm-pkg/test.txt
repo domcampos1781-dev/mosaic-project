@@ -1,0 +1,2 @@
+If you're reading this, the download worked. I recommend using GPM to reinstall whatever you downloaded from this directory until
+i can find a better solution. 
