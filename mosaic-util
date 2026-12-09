@@ -1,0 +1,25 @@
+#!/usr/bin/env python3
+
+# This will become a tool for me to use
+# when i need one app for multiple things.
+
+import sys
+import subprocess
+import math
+
+while True: 
+	cmd = input("(mosaic)")
+
+	if cmd == "upgrade":
+		subprocess.run(["sudo", "apt", "update"], check=True)
+		subprocess.run(["sudo", "apt", "upgrade", "-y"], check=True)
+
+	elif cmd == "exit":
+		break
+
+	elif cmd == "help":
+		print("upgrade, exit")
+
+	else:
+		print("Bad input, run 'help' for information.") 
+
