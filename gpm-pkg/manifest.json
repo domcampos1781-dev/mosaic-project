@@ -1,0 +1,7 @@
+{
+  "test": {
+    "path": "path/to/test.txt",
+    "filename": "test.txt",
+    "version": "1.0.0"
+  }
+}
