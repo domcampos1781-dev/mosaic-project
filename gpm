@@ -2,7 +2,6 @@
 
 import argparse
 import os
-import subprocess  # noqa: F401 - kept for upcoming post-install/Mosaic hooks
 import sys
 import requests
 
